@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyMap Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <header class="landing_page" id="landing_page">
+            <nav class="navbar" id="navbar">
+                <h1 class="brand_title" id="brand_title">
+                    SkyMap Dashboard
+                </h1>
+                <p class="date_time" id="date_time"></p>
+            </nav>
+            <div class="input_group" id="input_group">
+                <input type="text" name="searchCity" id="search_input" class="search_input" placeholder=" " autocomplete="off">
+                <label for="search_input" class="search_label" id="search_label">Search for a city or airport</label>
+                <button type="submit" id="search_btn" class="search_btn">Search</button>
+            </div>
+            <section id="main_container" class="main_container">
+                <div class="left_container" id="left_container">
+                    <h2 class="city_name" id="city_name">Hyderabad, IN</h2>
+                    <h1 class="temperature" id="temperature">17°C</h1>
+                    <h3 class="feels_like" id="feels_like">feels like: 15°C</h3>
+                    <h4 class="humidity" id="humidity">Humidity: 23%</h4>
+                    <h4 class="windspeed" id="windspeed">Windspeed: 1.5 M/s</h4>
+                    <h4 class="weather_condition" id="weather_condition">Weather Condition: Haze</h4>
+                </div>
+                <div class="right_container" id="right_container">
+                    <div class="map_box">
+                        <iframe  id="map_frame"
+                        class="map"
+                        title="location_map"
+                        loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </section>
+ <section class="hourly_section">
+    <h2>Hourly Forecast</h2>
+
+    <div id="hourly_container">
+        <!-- Weather hours will come here -->
+    </div>
+</section>
+<section class="daily_section">
+    <h2>7-Day Forecast</h2>
+
+    <div id="daily_container">
+        <!-- daily forecast here -->
+    </div>
+</section>
+
+
+        </header>
+    </main>
+    <div id="alert_box" class="alert hidden">
+    <span id="alert_message"></span>
+</div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
